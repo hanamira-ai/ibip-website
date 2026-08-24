@@ -247,10 +247,10 @@ contact: {
     "+62 21 3012 4200",
 
   email:
-    "info@ibip-indonesia.com",
+    "wadjis@ibip.id",
 
   alternateEmail:
-    "wadjis@ibip-indonesia.com",
+    "wadjis@gmail.com",
 
   address:
     "Sinarmas Land Plaza Tower I, 5th Floor, Jl. M.H. Thamrin No.51, Central Jakarta 10350",

@@ -63,10 +63,10 @@ function Footer() {
                 <Mail className="h-5 w-5 text-primary flex-shrink-0" />
                 <div className="flex flex-col">
                   <a href="mailto:info@ibip-indonesia.com" className="text-sm hover:text-accent transition-colors">
-                    info@ibip-indonesia.com
+                    wadjis@ibip.id
                   </a>
                   <a href="mailto:wadjis@ibip-indonesia.com" className="text-sm hover:text-accent transition-colors">
-                    wadjis@ibip-indonesia.com
+                    wadjis@gmail.com
                   </a>
                 </div>
               </li>

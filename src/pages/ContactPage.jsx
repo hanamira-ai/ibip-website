@@ -135,10 +135,10 @@ function ContactPage() {
                     <div>
                       <h3 className="font-bold text-lg mb-1">Email</h3>
                       <a href="mailto:info@ibip-indonesia.com" className="text-muted-foreground hover:text-primary transition-colors block">
-                        info@ibip-indonesia.com
+                        wadjis@ibip.id
                       </a>
                       <a href="mailto:wadjis@ibip-indonesia.com" className="text-muted-foreground hover:text-primary transition-colors block">
-                        wadjis@ibip-indonesia.com
+                        wadjis@gmail.com
                       </a>
                     </div>
                   </div>
